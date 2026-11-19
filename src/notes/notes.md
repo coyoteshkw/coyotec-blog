@@ -7,9 +7,9 @@ description: 遇到的问题、解决方案和零碎发现
 
 <!-- tags: nvim, markdown -->
 
-其实是~~[bullets.vim](https://github.com/bullets-vim/bullets.vim)~~autolist.nvim，因为其他的语法你可以手打而且也很容易处理，利用`markdown.nvim`或者直接动手写一个简单的宏就能搞定，但有序无序列表要自动化又不累手就麻烦得多，我尝试一些重型插件例如`mkdnflow.nvim`，收效甚微
+其实是 ~~[bullets.vim](https://github.com/bullets-vim/bullets.vim)~~ autolist.nvim，因为其他的语法你可以手打而且也很容易处理，利用`markdown.nvim`或者直接动手写一个简单的宏就能搞定，但有序无序列表要自动化又不累手就麻烦得多，我尝试一些重型插件例如`mkdnflow.nvim`，要么是没用要么是关键的地方没用
 
-`markdown.nvim`就有列表补全，但不够自动化，手动害得写判断，写完发现了和bullets.vim代码差不多长了会
+`markdown.nvim`就有列表补全，但不够自动化，手动写快捷键害得写判断，估计要写得完备的话写完发现和bullets.vim代码差不多长
 
 [autolist.nvim](https://github.com/gaoDean/autolist.nvim)是后起之秀，Lua化，代码量少，配置浅显易懂，重要的是好用
 
@@ -32,7 +32,7 @@ description: 遇到的问题、解决方案和零碎发现
 
 <!-- tags: nvim -->
 
-遇到了很蠢的情况，gitsigns插件之前被AI改过，擅自修改了gitsigns的符号，我没有意识到这种更改的后果，一直保持着更改状态没遇到问题，直到今天我安装了mini.statuscolumn插件，它为软换行状态在左侧行号栏中添加了换行符号，但加入后我的gitsigns状态就一直与行号间隔太近，我终于意识到这个符号其实就是Nerd Fonts后尝试为它添加前空格，却发现一直有一个淡绿色的提交与我修改的内容错开，总之就是丑的没边
+遇到了很蠢的情况，gitsigns插件之前被AI改过，擅自修改了gitsigns的符号，我没有意识到这种更改的后果，一直保持着更改状态没遇到问题，直到今天我安装了mini.statuscolumn插件，它为软换行状态在左侧行号栏中添加了换行符号，但加入后我的gitsigns状态就一直与新行号间隔太近，我终于意识到这个gitsigns符号其实就是Nerd Fonts后尝试为它添加前空格，却发现一直有一个淡绿色的提交与我修改的内容错开，总之就是丑的没边
 
 最后检查出来是因为我被AI修改了gitsigns的符合，但只修改了一半，已提交状态没修改，我哪知道它给我改的设置居然不是默认设置而是不知道从哪里找来的其他符号
 
