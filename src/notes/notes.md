@@ -3,6 +3,14 @@ title: Notes
 description: 遇到的问题、解决方案和零碎发现
 ---
 
+## broot迁移
+
+<!-- tags: 终端 -->
+
+将zsh从原本的野生配置换成zsh4human之后broot命令失效了，只能用broot而不是br命令启动
+
+用`broot --install`即可。在官方文档半天没翻到但是我有印象这玩意的存在，遂记录
+
 ## 最简单的Neovim Markdown补全工具 
 
 <!-- tags: nvim, markdown -->
