@@ -3,6 +3,26 @@ title: Notes
 description: 遇到的问题、解决方案和零碎发现
 ---
 
+## 数据属性data-attribue
+
+<!-- tags: css -->
+
+通过数据属性，可以很轻松地处理HTML中遇到的意外情况
+
+```html
+<article class="card" data-state="reversed"></article>
+```
+
+```css
+.card {
+ /* some code */ 
+}
+.card[data-state='reversed'] {
+  display: flex;
+  flex-direction: column-reverse;
+}
+```
+
 ## npx
 
 <!-- tags: nodejs -->
