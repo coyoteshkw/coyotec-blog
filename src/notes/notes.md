@@ -3,6 +3,34 @@ title: Notes
 description: 遇到的问题、解决方案和零碎发现
 ---
 
+## CSS类分组
+
+<!-- tags: css -->
+
+> [CUBE CSS - Piccalilli](https://piccalil.li/blog/cube-css/)
+
+通常我直接在html中写各种css类，利用人脑记忆保持顺序
+
+```html
+<h2 class="flex items-center bg-blue text-bold">
+```
+
+但其实CSS可以分组，用括号或竖线都可以。浏览器足够智能，会丢弃不需要的信息
+
+```html
+
+<article
+  class="[ card ] [ section box ] [ bg-base color-primary ]"
+  data-state="reversed"
+></article>
+
+
+<article
+  class="card | section box | bg-base color-primary"
+  data-state="reversed"
+></article>
+```
+
 ## 数据属性data-attribue
 
 <!-- tags: css -->
